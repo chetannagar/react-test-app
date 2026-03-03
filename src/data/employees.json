@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "department": "Engineering",
+    "position": "Frontend Engineer",
+    "email": "aarav.sharma@company.com",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "name": "Olivia Nguyen",
+    "department": "Marketing",
+    "position": "Content Strategist",
+    "email": "olivia.nguyen@company.com",
+    "status": "Remote"
+  },
+  {
+    "id": 3,
+    "name": "Ethan Johnson",
+    "department": "Sales",
+    "position": "Account Executive",
+    "email": "ethan.johnson@company.com",
+    "status": "Active"
+  },
+  {
+    "id": 4,
+    "name": "Sophia Patel",
+    "department": "HR",
+    "position": "HR Generalist",
+    "email": "sophia.patel@company.com",
+    "status": "On Leave"
+  },
+  {
+    "id": 5,
+    "name": "Liam Wilson",
+    "department": "Engineering",
+    "position": "Backend Engineer",
+    "email": "liam.wilson@company.com",
+    "status": "Active"
+  },
+  {
+    "id": 6,
+    "name": "Mia Chen",
+    "department": "Marketing",
+    "position": "SEO Specialist",
+    "email": "mia.chen@company.com",
+    "status": "Active"
+  },
+  {
+    "id": 7,
+    "name": "Noah Brown",
+    "department": "Sales",
+    "position": "Sales Development Rep",
+    "email": "noah.brown@company.com",
+    "status": "Remote"
+  },
+  {
+    "id": 8,
+    "name": "Ava Davis",
+    "department": "Engineering",
+    "position": "QA Engineer",
+    "email": "ava.davis@company.com",
+    "status": "Active"
+  },
+  {
+    "id": 9,
+    "name": "James Miller",
+    "department": "HR",
+    "position": "Recruiter",
+    "email": "james.miller@company.com",
+    "status": "Active"
+  },
+  {
+    "id": 10,
+    "name": "Isabella Garcia",
+    "department": "Sales",
+    "position": "Sales Manager",
+    "email": "isabella.garcia@company.com",
+    "status": "Active"
+  },
+  {
+    "id": 11,
+    "name": "Benjamin Martin",
+    "department": "Engineering",
+    "position": "DevOps Engineer",
+    "email": "benjamin.martin@company.com",
+    "status": "Remote"
+  },
+  {
+    "id": 12,
+    "name": "Charlotte Lee",
+    "department": "Marketing",
+    "position": "Brand Manager",
+    "email": "charlotte.lee@company.com",
+    "status": "On Leave"
+  },
+  {
+    "id": 13,
+    "name": "Lucas Anderson",
+    "department": "Engineering",
+    "position": "Product Engineer",
+    "email": "lucas.anderson@company.com",
+    "status": "Active"
+  },
+  {
+    "id": 14,
+    "name": "Amelia Thomas",
+    "department": "HR",
+    "position": "People Operations",
+    "email": "amelia.thomas@company.com",
+    "status": "Remote"
+  },
+  {
+    "id": 15,
+    "name": "Henry Taylor",
+    "department": "Sales",
+    "position": "Customer Success Manager",
+    "email": "henry.taylor@company.com",
+    "status": "Active"
+  }
+]
