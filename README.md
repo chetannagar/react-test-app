@@ -13,6 +13,59 @@ The React Compiler is enabled on this template. See [this documentation](https:/
 
 Note: This will impact Vite dev & build performances.
 
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm
+
+---
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## Run Development Server
+
+```bash
+npm run dev
+```
+
+Vite will start a development server.
+
+Open the URL displayed in the terminal (usually):
+
+```
+http://localhost:5173
+```
+
+---
+
+## Build the Project
+
+```bash
+npm run build
+```
+
+This generates the production build inside the `dist` folder.
+
+---
+
+## Preview Production Build
+
+```bash
+npm run preview
+```
+
+This runs a local server using the built production files.
+
+---
+
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
