@@ -1,12 +1,10 @@
 import { useState } from "react";
 import employeesData from "./data/employees.json";
-import type { Employee } from "./types/employee";
+import type { Employee, ModuleKey } from "./types/employee";
 import Sidebar from "./components/Sidebar";
 import Dashboard from "./components/Dashboard";
 import EmployeeDirectory from "./components/EmployeeDirectory";
 import './App.css'
-
-type ModuleKey = "directory" | "dashboard";
 
 const EMPLOYEES: Employee[] = employeesData as Employee[];
 

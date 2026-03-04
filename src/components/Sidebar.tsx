@@ -1,6 +1,5 @@
 import type { Dispatch, SetStateAction } from "react";
-
-type ModuleKey = "directory" | "dashboard";
+import type { ModuleKey } from "../types/employee";
 
 interface SidebarProps {
   activeModule: ModuleKey;
